@@ -10,7 +10,6 @@ An unofficial fan mod for **Minecraft 1.21.1 on NeoForge**.
 This repository holds the **[player guide](docs/guide/README.md)** and the place to
 **[report bugs](https://github.com/T6p/the-four-benders/issues)**. The mod's source code is not public.
 It describes version **1.0.0**. What changed in each version is in the [changelog](CHANGELOG.md).
-It describes version **1.0.0**. What changed in each version is in the [changelog](CHANGELOG.md).
 
 ## Download
 
