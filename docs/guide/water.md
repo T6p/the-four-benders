@@ -1,6 +1,6 @@
 # Waterbending
 
-Water is the element of change. You bend what is there: lakes, rain, plants, snow, a water skin, even damp air. Water stays joined to the lake you pull it from, freezes with **G** and melts back. Stances: **plants**, **blood** and **healing**.
+Water is the element of change. You bend what is there: lakes, rain, plants, snow, a water skin, even damp air. Water stays joined to the lake you pull it from, freezes with **G** and melts back. Hold **B** and scroll to set how much you take. Stances: **plants**, **blood** and **healing**.
 
 Keys are the defaults; rebind them in Options > Controls > Avatar, and the in-game scroll (**J**) shows your own. *(This page is generated from the in-game move list by `tools/gen_moves.py`; edit `moves.json`, not this file.)*
 
@@ -46,7 +46,7 @@ Keys are the defaults; rebind them in Options > Controls > Avatar, and the in-ga
 | **Shift** + **Right click** (hold: a column or wall you made, a form's water, water you sent or left hanging; nothing held) | that water is taken and painted out as the stroke where you drag |
 | **Shift** + **Right click** (hold), then **Left click** | razor ring: before the band is drawn out, your hands spin the water into a ring and fling it; it cuts what it passes, slicing through leaves and grass |
 | **Right click** with nothing held | draws water only when you look at water: a lake, a pool or a water cauldron (a creature you look at: the bubble, unless it is one to use within arm's reach); at the ground, grass, snow or the sky it does nothing, and at a door, a chest or a creature to use it is used as always |
-| **Right click** (at a lake, hold) | a curtain of the lake's water rises where you paint it; **Left click**: throw it; let go, it falls back. With no water held it takes an empty hand: an item in your hand (a bucket, a fishing rod, a weapon) is used as always |
+| **Right click** (at a lake, hold) | a curtain of the lake's water rises where you paint it; **Left click**: throw it; let go, it falls back. With nothing held it takes an empty hand: an item in your hand (a bucket, a fishing rod, a weapon) is used as always |
 | **R** (hold) + **Right click** (at a lake) | drag a mound of the lake's water about; wheel: farther / nearer; **Left click**: throw it all; **G**: freeze it there |
 | **Right click** (on joined lake water) | stretch it out as a curtain, still joined to the lake |
 | **Shift** + wheel in (the band) | octopus (only from the band) |

@@ -1,6 +1,6 @@
 # The Four Benders, player guide
 
-A guide to The Four Benders, a mod for Minecraft 1.21.1 (NeoForge), version 0.9.0.
+A guide to The Four Benders, a mod for Minecraft 1.21.1 (NeoForge), version 1.0.0.
 Keys are the defaults. You can change them in **Options > Controls > Avatar**, and the in-game scroll (**J**) always shows your own bindings.
 
 ## Start here

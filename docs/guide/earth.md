@@ -167,7 +167,7 @@ A stance of earthbending. Hold **Left Alt** and pick it on the wheel (tap **Left
 | Keys | What it does |
 |---|---|
 | Needs metal on you | an ingot, nugget or block of metal carried, metal armor worn, or the cable spool; bands sit on your forearms; the bands you shoot are iron nuggets, the whips need the cable spool worn |
-| **Left click** | an iron band flies out (an iron nugget each) and clamps on where it strikes: the legs (slowed; two: held fast), the arms (they cannot strike), the eyes (blinded); it falls off after a while |
+| **Left click** | an iron band flies out (an iron nugget each) and clamps on where it strikes: the legs (slowed; two: held fast), the arms (they cannot strike), the eyes (blinded); it falls off after a while, and a player who turns their view hard works all of theirs loose sooner |
 | **Shift** + **Left click** | three bands at once, fanned across your look (three nuggets) |
 | **Left click** (hold) | the cable off your spool (worn), led by your hand: its tip goes where you look; swept, it cuts what it passes through; resting on a creature, it wraps it; then a hard jerk of your look up or down yanks it to you, sideways flings it that way |
 | **V** (at a creature wearing your bands) | take hold of it by your bands on it: one tugs it to you, two drag it where you look, three or more lift it; a hard jerk of your look (two or more): slammed that way; **Left click**: throw it (harder the more bands); **G** with three or more: they close on it; **V** again: let go |

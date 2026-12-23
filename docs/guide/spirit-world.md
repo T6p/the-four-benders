@@ -55,3 +55,29 @@ One day in every twelve the two worlds touch. You are told the evening before an
 
 ## For operators
 `/avatar spirit enter [spirit|body] [players]`, `leave [players]`, `go <place>`, `solstice [start|stop]`, `portals open|shut`, `heart <-1..1>`, `face [players]` (gives a stolen face back), and `/avatar library [status | forgive | sink]`. `/locate structure avatar:wan_shi_tong_library` and `avatar:spirit_portal` find the two buildings. The numbers are in `avatar-common.toml`, sections `spirit` and `spirit.library`.
+
+## The Harmonic Convergence
+
+It never comes by itself. **The Avatar starts it**, or nobody does: a world without an Avatar has none.
+
+Vaatu is bound in the Tree of Time. When the Avatar crouches inside it and keeps still, he speaks to them, and they choose: **[Set Vaatu free]** or **[Leave Vaatu bound]**. Nothing happens until they click. Anyone else who sits there hears nothing of him.
+
+Set free, it takes **three days** until the planets meet. Everyone is told who did it, and you see the seven planets draw together: look south at night. A night slept through counts as a day gone by. Until then the Avatar can sit in the tree again and bind him once more. If the Avatar is not in the game when the day comes, the planets wait for them; if the world loses its Avatar, they drift apart.
+
+**Nobody has to fight him.** Stay home, or walk away from the fight, and he sinks back into the tree when the planets part.
+
+On the day, both spirit portals stand open to everyone, every element is stronger, and Vaatu is loose on the plain beside the Tree of Time. Go **in your own body**, through a portal: without it you cannot bend, and he takes no notice of you.
+
+- **Mix the elements.** Each element that hits him leaves its mark for about nine seconds. One mark: your blows hardly bite. Two or three: they do. All four at once: he reels for three seconds and everything lands hard. The Avatar can switch elements; otherwise bring friends.
+- **Watch what he does first.** He leans back and gathers darkness: the beam comes, so move sideways. A ring of smoke round him: step out of it. Smoke circling at your feet: walk away.
+- **Snap his threads.** From two thirds of his health on he takes hold of someone now and then with three glowing threads, and heals for as long as they hold. Every hit that lands on him snaps one. Snap all three and he reels: strike then. Running well away from him breaks them too, and he cannot take hold of anyone who has had Iroh's tea before the fight.
+- **Stay near Raava.** She joins the Avatar near the end, heals those beside her and halves what he does to them. Her own light burns him every few seconds, and every other time he fires his beam she meets it with hers, pushes it back into him and leaves him reeling.
+- **The last blow is the Avatar's.** You have about 25 seconds once he is spent. If the Avatar is somewhere else just then, he gathers himself again after that: hold him until they are back.
+
+**If you beat him,** the portals stay open for good, and lights hang in the night sky for days. **If the Avatar dies fighting him and nobody beats him before the planets part,** the world lies darker for five days and rifts open in it. It passes by itself, or sooner if you close them. Find each one (they open one to two hundred blocks from where people were, on open ground), crouch beside it and keep still: you sew it shut with light, from the ground up, in about eight seconds. Walk off and it comes undone. The last one brings the light back.
+
+The fight has its own music, heavier with each part. It follows the **Jukebox/Note Blocks** slider; `battleMusic` in `avatar-client.toml` sets how loud it is beside that (0 turns it off).
+
+Everyone who was there when he fell gets an **Orrery of the Seven**: seven little planets over a stone foot. They go their own ways until the Avatar sets him free, and draw into line as the day nears. Right-click it and it tells you the days left.
+
+Operators: `/avatar spirit convergence` says how things stand; `start`, `in <days>`, `cancel`, `won`, `held`, `lost` and `passed` set them. How many days the planets take (`days`; 0: he cannot be set free), how many days the dark lasts after he won (`darkDays`; 0: it never comes), how strong he is and what the two spirits are called (`darkName`, `lightName`) is in `avatar-common.toml`, section `convergence`.

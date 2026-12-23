@@ -3,6 +3,46 @@
 All notable changes to this mod. Versions follow [semantic versioning](https://semver.org): while the
 version starts with 0, any release may change controls, configs or saved data.
 
+## 1.0.0
+
+**Requirements:** Minecraft 1.21.1, NeoForge 21.1.228+, Sable 2.0.6, playerAnimator, GeckoLib. **Create: Aeronautics** is optional.
+**Multiplayer:** Both the server and all clients must be on `1.0.0` (older clients are rejected at login).
+
+Highlights: the Harmonic Convergence, hail, and a settings page.
+
+### Controls changed
+- No move's keys changed.
+
+### Added
+- **The Harmonic Convergence.** It only comes if the Avatar starts it. Crouching still inside the Tree of Time in the Spirit World, the Avatar hears Vaatu, who is bound in its roots, and chooses whether to set him free. Then it takes three days: everyone is told, and seven planets draw together in the southern sky. Until they meet, the Avatar can bind him again. On the day itself:
+  - both spirit portals stand open to everyone, and all bending is half again as strong;
+  - **Vaatu** rises on the plain of the Spirit World, with a beam, lashing arms, darkness that bursts out of the ground, and dark spirits he calls to his side. Each shows before it strikes.
+  - Every element that hits him leaves a mark for a few seconds. The more different marks he bears, the harder every blow lands, and all four at once make him reel. One Avatar can do it alone; so can four friends.
+  - Hurt, he takes hold of someone with three glowing threads and heals while they hold. Every hit on him snaps one; with the last he reels.
+  - Near the end **Raava** stands by the Avatar, heals whoever keeps close to her, burns him with her light, and pushes his own beam back into him.
+  - It has its own battle music: a part for each stage of the fight, and one for his end.
+  - Only the Avatar can strike the last blow. If they are elsewhere when he is worn down, he gathers himself again: hold him until they are back.
+  - Nobody has to fight him. Left alone, he sinks back into the tree when the planets part.
+- **What it leaves behind.** Win, and the portals stay open, with lights in the night sky and friendly spirits after dark. If the Avatar dies fighting him and nobody beats him in time, the days are dimmer for a while, dark spirits walk by night, and rifts hang open in the land. That passes by itself after five days, or as soon as you have crouched still beside each rift and sewn it shut with light.
+- **The Orrery of the Seven**, for everyone who was there when he fell: seven little planets over a stone foot, which draw into line as a convergence nears. Right-click it for the days left.
+- **Hail.** Blow wind through bent ice, a friend's or your own, and it tears loose and flies on with the wind as hailstones that sting and chill. Any wind does it to ice that is held, thrown or lying about; an ice wall takes a gathered gust. Shields stop hailstones, and another airbender can blow them back.
+- 5 advancements for it, some hidden.
+- Settings (section `convergence`): how many days the planets take (0: he cannot be set free), how hard he is, how long the dark lasts, and `darkName` / `lightName` to call the two spirits something else everywhere.
+- **A settings page.** Mods, The Four Benders, Config: a parchment scroll with the settings people ask for first. One tab is yours alone (screen shake, fire's look and colours, smoke, how see-through air is, how finely water is drawn); the other is the world's (whether bending changes the land, whether torn ground heals and how fast, how many days the planets take to meet, the two spirits' names, who roams, how hard bender NPCs fight). On a server its operators can change that one from the page; everyone else sees it locked. "Every setting..." opens the full list.
+- Operators: `/avatar spirit convergence start|in <days>|cancel|won|held|lost|passed`, or alone to see how things stand.
+
+### Changed
+- **Combustion and lightning no longer kill someone at full health in one blow.** From a master, by day, a calm combustion blast now takes about 8 hearts (was 11) and a full bolt about 9 (was 13). Someone held fast, slammed into a wall or with their guard just broken still takes half again as much, and that kills. Servers that had set these two themselves: they are now called `lightningBoltDamage` and `combustionBlastDamage`, so set them again.
+- **Three weak water moves hit harder.** From a master: an ice spike about 2 hearts (was 1), the great wave about 3 (was 2), a punch of the water arms about 1.5 (was half a heart or nothing), and both arms at once about 2. Servers that had set the great wave's damage themselves: it is now called `greatWaveDamage`.
+- **Players can fight their way out of iron bands.** Turn your view hard, back and forth, and every band on you wears loose sooner, as with bloodbending. You hear them rattle, higher as they give. `bandStruggle` sets how much turning it takes, 0 turns it off.
+
+### Fixed
+- A quick punch with the water arms often did nothing, most of all to someone close. The fist lands now.
+- Firebending did nothing at all to spirits: not to dark ones, not to Hei Bai in his rage. It burns them now.
+- A gathered gust aimed at a wall climbed and hit more than a block above where you aimed. It goes where you look now.
+- **Land claims and spawn protection** held for earth and lava, but some moves slipped past them: fire melted ice and lit or put out candles and campfires, wind blew out lights and pushed wooden doors, trapdoors and gates open, water froze or cooled lava, rocks thrown in from outside stayed there as blocks, combustion could blow holes in it, and metal plates, vine pillars and hardened vines stood up in its air. Every move asks now, for every block it would change.
+- Firebender's heat on ice made by bending left real water behind. The ice gives back what was there before.
+
 ## 0.9.0
 
 **Requirements:** Minecraft 1.21.1, NeoForge 21.1.228+, Sable 2.0.6, playerAnimator, GeckoLib. **Create: Aeronautics** is optional.

@@ -63,6 +63,7 @@ Keys are the defaults; rebind them in Options > Controls > Avatar, and the in-ga
 | Keys | What it does |
 |---|---|
 | Gusts and breath | open wooden doors, gates and trapdoors, ring bells, sound note blocks, put out fire, candles and campfires, blow snow away |
+| Wind through bent ice | hail: it tears the ice loose and flies on with the wind, stinging and chilling whoever it meets. Ice held out, thrown or lying about gives way to any wind, an ice wall only to a gathered gust; with a waterbender beside you, or as the Avatar by yourself |
 | Ships and loose physics blocks | your wind pushes them, and their sails catch more of it (wool, carpets, banners; a ship's sails most when they face your wind, nothing edge-on): light craft sail off, heavy ones barely stir; struck off the middle, they turn |
 
 ### Stances

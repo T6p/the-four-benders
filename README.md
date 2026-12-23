@@ -9,7 +9,8 @@ An unofficial fan mod for **Minecraft 1.21.1 on NeoForge**.
 
 This repository holds the **[player guide](docs/guide/README.md)** and the place to
 **[report bugs](https://github.com/T6p/the-four-benders/issues)**. The mod's source code is not public.
-It describes version **0.9.0**. What changed in each version is in the [changelog](CHANGELOG.md).
+It describes version **1.0.0**. What changed in each version is in the [changelog](CHANGELOG.md).
+It describes version **1.0.0**. What changed in each version is in the [changelog](CHANGELOG.md).
 
 ## Download
 
@@ -41,6 +42,8 @@ It describes version **0.9.0**. What changed in each version is in the [changelo
 - **[The Spirit World](docs/guide/spirit-world.md)**, lit by what you feel: calm, it is bright; angry or afraid, it goes dark.
   The Tree of Time, Koh the Face Stealer, Hei Bai, Iroh's tea, the Fog of Lost Souls, and spirit portals the
   Avatar can open for everyone.
+- **[The Harmonic Convergence](docs/guide/spirit-world.md#the-harmonic-convergence).** The Avatar can set free what is bound in the Tree of Time. Three days
+  later seven planets stand in line, all bending runs stronger, and Vaatu waits on the plain of the Spirit World.
 - **[Wan Shi Tong's Library](docs/guide/spirit-world.md#wan-shi-tongs-library)**, buried under a lone tower in the desert, and its owl.
 - **[Lion turtles](docs/guide/world.md#the-lion-turtle)**: islands far out at sea that are not islands. One can teach the Avatar energybending.
 - **[Enemies of the show](docs/guide/world.md#enemies-of-the-show)**: the Dai Li, the Equalists and a combustion assassin, out in the world
@@ -104,7 +107,9 @@ Open an issue on the [Issues](https://github.com/T6p/the-four-benders/issues) pa
   [GeckoLib](https://modrinth.com/mod/geckolib) (models and animations) and
   [playerAnimator](https://modrinth.com/mod/playeranimator) by KosmX (player animations).
 - Inspired by *Avatar: The Last Airbender* and by the ProjectKorra server plugin's idea of bending.
-- **AI disclosure:** this mod's code, and the scripts that draw its textures and synthesise its sounds,
+- The battle music is played by recorded instruments from the
+  [VSCO 2 Community Edition](https://github.com/sgossner/VSCO-2-CE) library by Versilian Studios (CC0, public domain).
+- **AI disclosure:** this mod's code, and the scripts that draw its textures, synthesise its sounds and write its music,
   were written with an AI coding assistant (Anthropic's Claude), directed, designed and play-tested by T6p.
   No AI image or audio generator was used.
 

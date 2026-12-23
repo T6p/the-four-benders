@@ -43,6 +43,7 @@ The `look` commands only change your own client. How fire, air, ice and bent wat
 | `/avatar spirit enter [spirit\|body] [players]` · `leave [players]` | send someone into the Spirit World, in spirit or in the body; bring them back |
 | `/avatar spirit go <place>` | stand before one of its places (`tree`, `gate`, `koh`, `hei_bai`, `tea`, `peak`, `fog`, `library`, `north_portal`, `south_portal`) |
 | `/avatar spirit solstice [start\|stop]` · `portals open\|shut` | the solstice now; open or shut the spirit portals |
+| `/avatar spirit convergence [start\|in <days>\|cancel\|won\|held\|lost\|passed]` | the Harmonic Convergence: how things stand, or set them |
 | `/avatar spirit heart <-1..1>` · `face [players]` | how calm your heart is there; give back a face Koh took |
 | `/avatar turtle [status]` · `go [blocks]` · `here` · `remove` | where the lion turtles swim; go to the nearest one, that far before its face; call one to the deep sea before you; take the nearest one out of the world |
 | `/avatar library [status \| forgive \| sink \| seeker]` | what the owl remembers; forgive, sink the one you are at, send a fox |
@@ -55,6 +56,14 @@ Nothing in play makes someone a bloodbender who cannot bend water; `/avatar subo
 - They practise and grow in that one art: its mastery decides their chi, force and cost, as the element's does for everyone else. They can go all the way, from nothing to a master, on that art's own moves. They start where they stand in it, or from nothing with `fresh` at the end (`/avatar subonly blood fresh`). `/avatar mastery` shows how far they have come, and `/avatar mastery set <stance> <0-1>` moves them along.
 - The element's own gifts (soft landings, running on water and the like) are not theirs, and no master teaches them another element. The moon, the sun, the comet and chi-blocking work on them as on any bender of that element.
 - It stays with them through death. `/avatar subonly off` gives the whole element back, with what they had practised of it. Giving them an element or a new life ends it too.
+
+## The settings page
+**Mods → The Four Benders → Config** opens a parchment page with the settings people ask for first.
+
+- **Yours**: only this game's own look and speed. Screen shake, fire in pixels or smooth and its colours, smoke, how see-through air is, how much your own gust thins round the crosshair, white water, lights from fire, and how finely bent water is drawn (turn it down if big water fights are slow).
+- **The world**: the same for everyone on it. Whether bending changes the land, whether torn ground heals and after how long, how many days the planets take to meet once the Avatar has set the dark spirit free, what its two spirits are called, whether Dai Li, Equalists and assassins roam, whether lion turtles swim the seas, and how bender NPCs fight: *Gently* (half the harm, slower), *As made*, or *Hard* (faster and tougher, but never hitting harder than a player with the same move).
+- On a server this tab shows the server's settings. **Operators can change them from here**, for everyone at once; for all others it is locked.
+- **As it was made** puts the open tab back (click twice). **Every setting...** opens the plain list of everything in both files below.
 
 ## Config files
 The mod writes two files into your `config` folder the first time it starts:
@@ -86,6 +95,7 @@ Every option in the files has a comment and a range. These are the ones most peo
 | `[looks]` | `airSeeThrough` | 0.4 | how much more see-through bent air is drawn |
 | `[looks]` | `shaderFallback` | AUTO | fire, air and bent water drawn so shader packs (Iris) can show them: `AUTO` while a pack is on, `ALWAYS`, `NEVER` |
 | `[looks]` | `impactShake` | 1.0 | screen shake from impacts (0-2) |
+| `[looks]` | `battleMusic` | 0.8 | how loud the Harmonic Convergence's battle music is (0-1; 0: none); it also follows the game's Jukebox/Note Blocks slider |
 | `[looks]` | `airTattoos` | true | airbending tattoos |
 | `[ice]` | `iceSpikes` | MIXED | how ice spikes look; each look's cluster (how many small spikes, how far out, how tall) is in its own section under `[ice]` |
 | `[combos]` | `comboStrip` | true | the combo strip under the crosshair (and `comboStripSound`) |
