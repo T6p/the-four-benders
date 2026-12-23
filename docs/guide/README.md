@@ -1,6 +1,6 @@
 # The Four Benders, player guide
 
-A guide to The Four Benders, a mod for Minecraft 1.21.1 (NeoForge), version 0.1.0.
+A guide to The Four Benders, a mod for Minecraft 1.21.1 (NeoForge), version 0.9.0.
 Keys are the defaults. You can change them in **Options > Controls > Avatar**, and the in-game scroll (**J**) always shows your own bindings.
 
 ## Start here
@@ -20,6 +20,10 @@ Every move with its keys. These pages are generated from the same list as the in
 
 ## The world
 - [The world](world.md): bender NPCs, creatures, structures, items, the sky, advancements.
+- [The Spirit World and Wan Shi Tong's Library](spirit-world.md): the owl's library in the desert, crossing over, Koh, Hei Bai, the portals, the solstice.
+- [Weapons](weapons.md): the boomerang, war fans and throwing knives, what they do without bending, and the fall roll.
+- [The pro-bending arena](arena.md): the Arena Bell, the ring, a match's rules and its commands.
+- [The Agni Kai](agni-kai.md): the Agni Brazier, the firebenders' duel, the winner's choice and the burn scar.
 
 ## Running it
 - [Commands and config](commands-and-config.md): every `/avatar` command and the main config options.

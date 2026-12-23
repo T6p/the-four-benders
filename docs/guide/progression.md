@@ -2,7 +2,7 @@
 
 How you grow from a newborn bender to the Avatar. Numbers are the default server config; a server can change them.
 
-**On this page:** [Chi](#chi) · [Mastery](#mastery) · [Training](#training) · [The four teachers](#the-four-teachers) · [Masters and forms](#masters-and-forms) · [Scrolls](#scrolls) · [The Avatar cycle](#the-avatar-cycle)
+**On this page:** [Chi](#chi) · [Mastery](#mastery) · [Training](#training) · [The four teachers](#the-four-teachers) · [Masters](#masters) · [Scrolls](#scrolls) · [The Avatar cycle](#the-avatar-cycle)
 
 ## Chi
 Chi is what bending costs. Holding and moving matter, throws, blocks torn out of the ground and stomps all spend it.
@@ -92,21 +92,25 @@ Four creatures from the show each teach a **style** to a bender of their own ele
 
 Where to find them: see [The world](world.md#creatures).
 
-## Masters and forms
-A **form** is a move with its own shape, kept in your book. You can learn forms from masters and from other players.
+## Masters
+Masters don't teach moves: your moves come from training and from using your bending. What a master of your own element does is test you.
 
-**From a master NPC:** right-click a master of your own element with an empty hand. They say "Watch." and show one of their forms. Repeat it with good tries in a row: 5 for a small form, 8 for a medium one, 10 for a big one. Tries less than 8 ticks apart don't count. The lesson ends if you go more than 10 blocks away or make no try for 30 seconds.
+### Master trials
+Right-click a master of your own element with an empty hand. Once your bending has grown enough since your last passed trial, they offer you a **trial**; until then they tell you to come back later. A card gives you **[Take the trial]** or **[Not now]** (they offer again after about 10 minutes). Each element's trials come in turn:
 
-**From a player:** they use **Teach** on a form in their J screen (they must have used it to at least 0.3 practice). You have 60 seconds to accept.
+| Element | Trials |
+|---|---|
+| Earth | knock down the master's stone pillar with your bending (your hands won't move it) · hold your ground against the master's blows |
+| Water | put out the campfires round the master with your water · hold your ground |
+| Fire | light the cold campfires with your fire · hold your ground · meet the master's fire stream with your own and hold |
+| Air | keep a falling leaf in the air with your bending · blow out the master's candles |
 
-A learned copy goes into your book slightly changed, and you're asked whether to put it on its key (**[Put it on]** or **[Keep mine]**). Each form carries a lineage line, such as "Taught to you by…".
-
-- **Dialects:** each master's forms are rolled from its region (desert, mountain, snow, jungle, coast, plains). Masters within the same 256-block area share a style.
-- **Schools:** `/avatar school name <words>` names at least 2 of your own forms as a school. A student who learns 60% of its forms carries its name.
+- In **hold your ground**, the master's blows do no harm but are counted. Too many, and the trial is over.
+- Walking away (more than 24 blocks) or running out of time (75 seconds where a trial has no length of its own) fails it. You can try again a minute later.
+- The better you already bend, the harder the trial: a taller pillar, more fires and candles, longer to hold, fewer blows allowed.
+- **Passing** grows your mastery of the element (about as much as five minutes of fighting), brings a stance you have begun a step nearer, and the master tells you in a word how far you have come. Your first pass earns an advancement.
 
 ## Scrolls
-**Technique scrolls** (about 80) explain how to do a technique. They unlock nothing and aren't used up. They drop from bender NPCs and turn up in many chests.
-
 **Teaching scrolls** open a forbidden or lost art for a bender of their element, then crumble.
 
 | Scroll | Kind | What it teaches | Found in | Chance |
@@ -117,6 +121,23 @@ A learned copy goes into your book slightly changed, and you're asked whether to
 | Breath of Fire (Iroh) | lost art | a crouched breath, held on, swells into it | Sun Warrior ruins, fire homes, jungle temples | 6% |
 | Lava Flood (Ghazan) | forbidden | the lava stance; held lava flung as a rolling surge | ruined portals, nether fortresses | 4% |
 | Dai Li | | earth gloves after a stomp; wall climbing | earth homes, stronghold libraries | 6% |
+
+Every scroll shows its steps from the same list as the **J** scroll, in your own keys.
+
+**Move scrolls** show how one move is done. Anyone can read them and keep them. J remembers the instructions once you read the scroll and shows them when you know the corresponding element and stance. Reading grants no bending abilities. If you already had a scroll before this update, read it again to add it to J. A chest that can hold one has the chance below of holding one of its scrolls, picked at random.
+
+| Found in | Scrolls | Chance |
+|---|---|---|
+| Shrine | any of the twelve | 50% |
+| Water homes | the great wave, the flow, ice dome and ice spikes, the band and the octopus, the healing spring, the swamp giant | 35% |
+| Fire homes, Sun Warrior ruins | Iroh's fireball, the curving punch | 35% |
+| Air homes, air ruins | the air scooter, the air ball | 35% |
+| Earth homes, badgermole den | the earth shelter | 30% |
+| Igloos | ice dome and ice spikes, the band and the octopus | 25% |
+| Camps | the earth shelter, Iroh's fireball, the curving punch, ice dome and ice spikes, the band and the octopus, the air ball | 15% |
+| Jungle temples | the swamp giant | 15% |
+| Ocean ruins | the great wave, the flow | 10% |
+| Ruined portals, nether fortresses | Ghazan's lava disc | 8% |
 
 ## The Avatar cycle
 Only one player in a world can be the Avatar. The order is **water → earth → fire → air**, and round again: from the element you were born to, you learn the next three in that order.
@@ -134,4 +155,8 @@ You can also ask a **player** who is an Expert in your next element: `/avatar ma
 - **Near death:** a blow that would leave you under a quarter of your health does nothing, and the Avatar State takes over (if it's ready).
 - **Dying:** the Avatar wakes still the Avatar. Only a death **in** the Avatar State ends it: you go back to your birth element (practice kept), and the cycle is broken for 30 game days.
 
-**Past lives:** at an Avatar shrine's altar, the past Avatar of the element you bend (Kuruk, Kyoshi, Roku, Yangchen) comes and tells you of a move, once a game day. **Aang** comes to an Avatar who knows all four and has woken the State, and teaches **energybending**: hold your look on the ring as their spirit pushes back; held to the end, their bending is yours to take or give back. Slip, and their spirit throws you back.
+**Past lives:** at an Avatar shrine's altar, the past Avatar of the element you bend (Kuruk, Kyoshi, Roku, Yangchen) comes and tells you of a move, once a game day. **Aang** comes to an Avatar who knows all four and has woken the State, and tells them which way a **lion turtle** swims.
+
+**Energybending:** an Avatar of all four elements, with the State awake, learns it from a [lion turtle](world.md#the-lion-turtle), far out at sea. Then **X** at someone within touch: hold your look on the ring as their spirit pushes back; held to the end, their bending is yours to take or give back. Slip, and their spirit throws you back. (In a world where no lion turtle swims, Aang teaches it himself.)
+
+**Bending taken?** The Avatar can give it back, and so can a lion turtle.

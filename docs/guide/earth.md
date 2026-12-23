@@ -47,7 +47,7 @@ Keys are the defaults; rebind them in Options > Controls > Avatar, and the in-ga
 | Wheel in, gripping a wall or ring of three parts or more | its parts close in |
 | **V** (at a loose rock or yours still flying; at a pillar or wall, then a pull) | into your hand (a wall: the part you look at; held still first: the whole wall) |
 | **V** + **Right click** (hold) + mouse, a rock in hand | turn it |
-| Wheel, a rock in hand | nearer / farther; at its closest, three more notches inward: it closes round you as armor (**V** takes it off again); or jerk your look hard down at yourself with the rock in hand |
+| Wheel, a rock in hand | nearer / farther; jerk your look hard down at yourself with the rock in hand: it closes round you as armor (**V** takes it off again) |
 | **Left click**, wearing earth armor (at a creature, or at no earth near) | its stone glove flies, one hand then the other. Held: it grabs what it reaches and drags it back to you; let go before it lands: a fist that punches |
 | ... a hard jerk of your look while the glove holds someone | slammed the way you jerked, and pinned to the ground or wall they meet, the glove their cuff, for a few seconds |
 | Wearing earth armor, in the air, walking into a wall of earth | your rock shoes hold on it: jump climbs, **Shift** goes down, sideways walks along it; no fall is counted. It costs a little chi |
@@ -147,11 +147,10 @@ A stance of earthbending. Hold **Left Alt** and pick it on the wheel (tap **Left
 | **Left click** | a glob of it lobbed in a heavy arc; it splatters where it lands and lies burning till it crusts over |
 | **Left click** (hold) | spray: lava drops scatter wide and short, setting fire where they land |
 | **Shift** + **Left click** | all of it at once, one heavy ball |
-| Turn your look in a circle (or **Right click**, tapped) | it spins flat into a lava disc, Ghazan's (**Left click** throws it; a circle again: a lump) |
+| Turn your look in a circle | it spins flat into a lava disc, Ghazan's (**Left click** throws it; a circle again: a lump) |
 | **Right click** (hold; or on your lava hanging, flying or a molten wall coming down) | in your hand (**Shift**: all your loose lava near, gathered): heavy and slow, it follows your look and burns what it sweeps; the wheel: nearer / farther; a flick throws it as a ball; let go still it falls (**Shift**: it hangs a while); **Left click**: driven off; **V** held takes it on (let go of **Right click** and **V** keeps it; press **Right click** again and it is back in your hand); **V** on one thrown a moment ago: called back |
 | **Z** | slam it into the ground: more vents burst open ahead, the more lava it was |
 | **G** | cool it into rock in its shape |
-| **Middle click** | draw more lava in |
 
 ## Metal
 
@@ -175,11 +174,10 @@ A stance of earthbending. Hold **Left Alt** and pick it on the wheel (tap **Left
 | **V** (hold) at a metal block, a pull | it tears out into your hand (a hard jerk: it is torn out and flung where you look); a door swings |
 | **V** at metal in flight | a band, a blade, an arrow: caught out of the air |
 | **V** at your bands lying about | the nuggets fly back to you |
-| **Right click** | a cable (the spool reaches farther than the bands): a tap reels you in to where it struck, or the creature to you |
-| **Right click** (hold) | hang on the cable and swing; let go of **Right click** and you let go of it |
+| **Right click** (hold) | a cable flies where you look (the spool reaches farther than the bands); keep holding and you hang on it and swing; let go of **Right click** and you let go of it |
+| **Right click** (hold), jerk your look back up | the cable reels in: you to where it struck, or the creature to you |
 | **R** (hold) | a shield of iron plates before you that goes with your look (a fast sweep spreads it wider); **Left click**: its plates fly off as blades |
 | **R** (hold) at metal | iron bars: bent apart, and on as your look sweeps over them; a metal wall: torn open; a metal floor you stand on: your look pushed along it sends a ripple of metal out |
-| **Shift** + **R** | plates over your body as armor (again: off) |
+| Metal held, jerk your look down at yourself | it goes on as plates of armor over your body (**V** again: they come off into your hand) |
 | **G** (metal held) | it changes form: a blade, a sheet, a lump again (**Shift**: torn into shrapnel along your look) |
 | **Z** | cables stab the ground and throw you up and along your look (you land unhurt) |
-| **H** | with the cable spool on: fire the cable, as **Right click** does |

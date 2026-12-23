@@ -24,6 +24,18 @@ At zero chi you are exhausted until it refills to a quarter. Earthbenders have t
 **Firebending (or waterbending) suddenly stopped working.**
 Probably an eclipse: a solar eclipse stops all firebending for 5 minutes, a lunar eclipse all waterbending. See [The sky](world.md#the-sky).
 
+**Can I be a bloodbender (or a lightningbender...) without bending the element itself?**
+Not in play: it is not how bending works in the show. An operator can do it: `/avatar subonly blood`. See [One sub-bending alone](commands-and-config.md#one-sub-bending-alone).
+
+**How do I get into the Spirit World?**
+Sit down at an Avatar shrine's altar, a second time if a past Avatar has already spoken to you today. See [Ways in](spirit-world.md#ways-in).
+
+**I can't bend in the Spirit World.**
+You are there in spirit: your body, and your bending, stayed behind. Go through a spirit portal to be there in the body.
+
+**My face is gone.**
+Koh has it. Go back to him and hold out this time, or ask an operator for `/avatar spirit face`.
+
 **Where are the masters?**
 In the four nation homes: an Air Temple on mountain peaks, a Water Tribe village in the snow, an Earth Kingdom fort on the plains, and a Fire Nation temple in badlands and deserts. See [Structures](world.md#structures).
 
@@ -32,6 +44,12 @@ In this version there is no screen for it: you notice it as your moves grow, and
 
 **Leftover rocks or water are lying around.**
 Bodies merge back into blocks once they settle and expire after a minute. An operator can clean up with `/avatar clear`.
+
+**Fire, air or bent water are invisible with a shader pack (Iris, Complementary and the like).**
+They are drawn a simpler way while a shader pack is on, so the pack can show them: fire from baked flame pictures, air a bit
+bolder, water as see-through blocks. That is on by itself (`/avatar look packs auto`). If they still vanish, try
+`/avatar look packs always`; `/avatar look packs never` brings back the usual look without a pack. Lightning's glow, fire's
+light on the ground and the shimmer over fire don't show under a pack yet.
 
 **The server lags when we use water.**
 Big amounts of water at power 9-10 are expensive. See [Servers > Performance](servers.md#performance).

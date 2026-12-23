@@ -28,7 +28,7 @@ Keys are the defaults; rebind them in Options > Controls > Avatar, and the in-ga
 |---|---|
 | **Left click** | punch (hold: it grows into a blast; a strong one breaks walls; **Shift**: a fan of three) |
 | **Left click** (looking down at your feet) | fire bomb: the fist strikes the ground and fire races out all round (hold first: bigger) |
-| **Shift** + **Left click** (hold, hands empty) | Breath of Fire: a short breath from the mouth that swells into Iroh's breath of fire |
+| **Shift** + **V** (hold) | Breath of Fire: a short breath from the mouth that swells into Iroh's breath of fire |
 | **Z** | kick (**Shift**: all round; in the air: axe kick; looking down in the air: dive) |
 | **Z** (hold), then sweep your look | the kick grows as your look moves, never by waiting. Swept across, it goes out as a wave of fire along the ground over what you swept; a full turn is the ring kick |
 | **Z** (at your feet) | slide kick, low along the ground |
@@ -73,14 +73,14 @@ Keys are the defaults; rebind them in Options > Controls > Avatar, and the in-ga
 | Fire against water or wind | each is weighed against the other: fire boils off as much water as it is strong, wind blows out only fire weaker than it |
 | **Space** (in the air, hold) | jets: fly where you look with **W**, hover without; they burn chi fast; let go to drop, **Space** again to light them (**Z** off them: a wheel of fire) |
 | **Space**, **Space** (a way pressed) | jet-step: a low dash that way on a burst of fire from the feet (Azula's); land and step again |
-| Blue fire | with the trait, fire you turn white-hot burns blue |
-| Lightning into water or metal | electrify it |
+| Blue fire | with the trait, all your fire burns blue and hotter; **G** makes it white-hot on top, and your heat hisses higher as it boils and melts |
 
 ### The world answers
 
 | Keys | What it does |
 |---|---|
 | Your fire in flight | cooks raw food lying in its way, lights candles and campfires it passes, dries wet sponges and burns cobwebs away |
+| Craft over your fire | flames under a ship, a balloon or loose physics blocks lift them, far more under wool; under a balloon's envelope your fire fills it with hot air that lifts it like a burner and cools slowly once you stop; light craft rise, heavy ones do not |
 
 ## Lightning
 

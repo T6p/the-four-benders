@@ -1,6 +1,6 @@
 # Waterbending
 
-Water is the element of change. You bend what is there: lakes, rain, plants, snow, a water skin, even damp air. Water stays joined to the lake you pull it from, freezes with **G** and melts back. Hold **B** and scroll to set how much you take. Stances: **plants**, **blood** and **healing**.
+Water is the element of change. You bend what is there: lakes, rain, plants, snow, a water skin, even damp air. Water stays joined to the lake you pull it from, freezes with **G** and melts back. Stances: **plants**, **blood** and **healing**.
 
 Keys are the defaults; rebind them in Options > Controls > Avatar, and the in-game scroll (**J**) shows your own. *(This page is generated from the in-game move list by `tools/gen_moves.py`; edit `moves.json`, not this file.)*
 
@@ -16,11 +16,12 @@ Keys are the defaults; rebind them in Options > Controls > Avatar, and the in-ga
 | **V** (hold), then pull: move your look, or walk back | more water keeps coming for as long as you pull, up to what you can hold; pulled from a lake it stays joined to it. A lot of water drags your look while you pull. A hard jerk of your look snaps it off as it is, and no more comes |
 | **V** (still held) + **Left click** | pull more in (hold: keep pulling) |
 | **V** (held, at a lake) | the water stays joined to the lake; drag it where you look |
-| **V** (after a throw, not looking at water) | call your water back (within five seconds and 24 blocks) |
+| **V** (after a throw, not looking at water) | call your water back (within five seconds and 10 blocks: it streams back gently; farther off, it stays where it lies) |
 | **V** again (water held) | draw it in tighter: a form back to the ring, back round you from in front; at water, more drawn in; hold: your thrown water flows back into it. It never lets go (**Z** pours it) |
+| **V** (while a whip is out) | let it go: all its water falls where it is and splashes, and nothing comes back to you |
 | **Middle click** | draw more |
 | Wheel out / in | hold it in front / back round you as the ring |
-| Wheel in (at the ring) | wear it; in the vanilla look, into your water skin |
+| Wheel in (at the ring) | into your water skin |
 | **Shift** (held still a moment and a half) | the band: your water closes into one band circling you, apart from the ring your whip rests in; it stops shots from every side; **Left click** fires water bullets off it (hold: a volley), **Shift** + **Left click** sends it out all round as a wave, **Shift** + wheel in grows it into an octopus (swinging held water all the way round you crouched makes it too) |
 | **V** (no water near) | water drawn out of the plants round you or aimed at (they wither); no plants either: a little out of the damp air (more in wet lands, none in the Nether) |
 
@@ -40,15 +41,16 @@ Keys are the defaults; rebind them in Options > Controls > Avatar, and the in-ga
 
 | Keys | What it does |
 |---|---|
-| **Right click** (hold, on a water spout) | draw a broad band of water (Shift would drop you off the spout, so here the plain click does it) |
+| **Right click** (hold, on a water spout) | draw a broad band of water (**Shift** would drop you off the spout, so here the plain click does it) |
 | **Shift** + **Right click** (hold) | the wide curtain: your water is painted out as a broad band where you drag your look |
 | **Shift** + **Right click** (hold: a column or wall you made, a form's water, water you sent or left hanging; nothing held) | that water is taken and painted out as the stroke where you drag |
 | **Shift** + **Right click** (hold), then **Left click** | razor ring: before the band is drawn out, your hands spin the water into a ring and fling it; it cuts what it passes, slicing through leaves and grass |
-| **Right click** (at a lake, hold) | a curtain of the lake's water rises where you paint it; **Left click**: throw it; let go, it falls back |
+| **Right click** with nothing held | draws water only when you look at water: a lake, a pool or a water cauldron (a creature you look at: the bubble, unless it is one to use within arm's reach); at the ground, grass, snow or the sky it does nothing, and at a door, a chest or a creature to use it is used as always |
+| **Right click** (at a lake, hold) | a curtain of the lake's water rises where you paint it; **Left click**: throw it; let go, it falls back. With no water held it takes an empty hand: an item in your hand (a bucket, a fishing rod, a weapon) is used as always |
 | **R** (hold) + **Right click** (at a lake) | drag a mound of the lake's water about; wheel: farther / nearer; **Left click**: throw it all; **G**: freeze it there |
 | **Right click** (on joined lake water) | stretch it out as a curtain, still joined to the lake |
 | **Shift** + wheel in (the band) | octopus (only from the band) |
-| **Shift** + wheel in (held) | water arms (**Left click**: punch; **Shift** + **Left click**: both) |
+| **Shift** + wheel in (held) | water arms (**Left click**: punch; **Shift** + **Left click**: both; **Left click** held: the fist grabs what it reaches and carries it where you look (wheel: nearer or farther), let go to set it down or throw it as you swing, jerk the look to hurl it; held at a wall: the arm pulls you there and holds on); off the ground walking into a wall: the arms hold on to it (**Space**: climb; **Shift**: down; sideways along it; over the top at its edge; let go of **W**, or **Space** looking away to push off) |
 
 ### Raise
 
@@ -57,6 +59,8 @@ Keys are the defaults; rebind them in Options > Controls > Avatar, and the in-ga
 | **R** (hold) | your water rises where you look: a little column (**Shift**: a wall); let go, it stands a moment (**Left click**: an ice disc off the column, the wall bursts out; **G**: ice; **R** again: it falls) |
 | **R** (at a pool, tap) | the pool's own water rises a little out of it: **Left click** slices frozen ice discs off it and throws them; **G** freezes it there |
 | **R** (at your feet) | ride your water as a wave (**G**: ice slide; **R** again ends it) |
+| **R** (at your feet, standing on a raft or a boat in water) | the water under it drives it the way you look, carrying you with it; heavy craft go slower (**R** again: it stops) |
+| Your water and floating craft | thrown water, a torrent, a wave or a flood that meets a raft, a boat or a ship in the water carries it along a way; heavy ones barely stir |
 | **R** (at ice or snow) | ice spikes (with water held: looking down at it) |
 | **Shift** + **R** (at ice or snow) | an ice wall across your look (with water held: looking down at it, as the spikes) |
 | **V** (hold, at a lake), then **R** (hold) | the flow: with your water still joined to the lake, it runs out of the lake into a long stream that follows your look (wheel: nearer / farther; **G**: freeze it; **Shift** as it starts: big; let go of **R**: it ends). **R** held at a lake by itself never turns into it |
@@ -147,10 +151,10 @@ A stance of waterbending. Hold **Left Alt** and pick it on the wheel (tap **Left
 | Keys | What it does |
 |---|---|
 | **V** | vines rise out of the plants near and coil round you (again: they sink); at a creature with vines out: one wraps it and carries it where you look (**Left click** flings it, **V** lets go); a hard jerk of your look flings it where your look lands |
+| **V** (hold, at a creature), then press your look down at its feet | roots come up out of the plants round it and hold it fast (let go before that: **V** as always) |
 | **Left click** (vines out) | a vine whips out at what you look at |
 | **Left click** (hold, the ring out) | the vines braid into one and lunge along your look (breaks guards) |
 | **Left click** (no vines out, at plants) | a vine lashes out of them |
-| **Shift** + **Left click** | a thicket bursts out all round you and throws everyone near away |
 | **Right click** (looking up at a tree) | a vine drops out of it into your hands: swing (**Right click** at the next tree swings on, at nothing lets go) |
 | **Space** (hold, swinging) | climb the vine: it draws you up toward the tree it hangs from; let go and you swing from there |
 | **R** (hold), then raise your look | you take hold of the ground among the plants where you look, and nothing rises until your look moves. Raised: a pillar of braided vines twists up there, as high as you look, and lifts whoever stands on it; it grows on as you look higher, then sinks back in its time |
@@ -158,11 +162,10 @@ A stance of waterbending. Hold **Left Alt** and pick it on the wheel (tap **Left
 | **R** (hold), then a hard jerk up | a thicket bursts out all round you and throws everyone near away |
 | **R** (at your feet) | a vine springs up under you and throws you along your look |
 | **G** (the ring out) | the vines harden into a ring of wood round you |
-| **G** (no vines out, at a creature among plants) | roots grow up round it and hold it |
-| **Shift** + wheel in | the ring spreads into eight tentacles that lash at whatever comes near (**Left click**: at what you look at); with no ring: two vine arms from your shoulders that punch with **Left click**; wheel out: back |
+| **Shift** + wheel in, or swing your look all the way round you crouched | the ring spreads into eight tentacles that lash at whatever comes near (**Left click**: at what you look at); with no ring: two vine arms from your shoulders that punch with **Left click**; **Shift** + wheel out: back |
 | **Z** | a carpet of vines rushes over the ground along your look as you let go, tangling whoever it reaches |
 | **Z** (hold), then sweep your look | carpets of vines rush out over all you swept as you let go: one every thirty degrees, five at most |
-| **Shift** + **Z** | a rolling wall of vines throws whoever it meets; a master plantbender holding it rises on the swamp giant (**Left click** slams an arm, **Shift** + **Left click** sweeps, **Z** sinks) |
+| **Shift** + **Z** (hold), then push your look forward along the ground | a rolling wall of vines rolls that way and throws whoever it meets; a master plantbender holding on rises with it into the swamp giant (**Left click** slams an arm, **Shift** + **Left click** sweeps, **Z** sinks) |
 
 ## Blood
 
@@ -184,8 +187,8 @@ A stance of waterbending. Hold **Left Alt** and pick it on the wheel (tap **Left
 | ... then a hard jerk of your look down | it is slammed into the ground |
 | ... then a hard jerk of your look any other way | it is flung where your look lands (**Left click** flings it too) |
 | **R** | pin it in the air where it is, helpless, so your look is free; **R** again takes it up again |
-| **Right click** (at another creature) | the one you hold is driven at it and made to strike it |
-| **Shift** + **V** | a master bloodbender seizes everyone within 8 blocks at once and holds them frozen; **G** makes them all kneel, **Z** slams them all, **V** lets go |
+| ... then hold **Right click** | it walks on the ground where your look leads; lead it into another creature and it strikes it; let go and it hangs again |
+| **Shift** + **V** | a master bloodbender seizes everyone within 8 blocks at once and holds them frozen; press your look down and they all kneel (raise it and they stand), a hard jerk of your look down slams them all, **V** lets go |
 | Blood sense | at night in this stance, creatures within 16 blocks glow red through walls |
 
 ## Healing
@@ -206,7 +209,7 @@ A stance of waterbending. Hold **Left Alt** and pick it on the wheel (tap **Left
 | **V** (gloves on, at someone you touch) | draw the fire and poison out of them |
 | **Right click** (hold) | heal whoever you touch or look at close by. Move your look slowly over them, as hands over a wound, and it heals faster; a hard jerk of your look tears your hands away and it stops |
 | **Shift** + **Right click** (hold) | a master healer: everyone round you heals a little |
-| **G** (hold) | heal yourself |
+| **Right click** (hold, looking down at yourself) | heal yourself; slow strokes of your look over yourself heal faster |
 | **Left click** (at a bender you touch) | send them some of your chi |
 | **R** (hold), then raise your look | you take hold of the ground where you look; raise your look and the water pours out there as a healing spring: whoever stands in it heals and fire goes out, for ten seconds |
 | No water held | **Right click**, **G** and **R** draw it first |

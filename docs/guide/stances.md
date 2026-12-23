@@ -21,7 +21,7 @@ Some stances open from a scroll, some from where you bend (a hidden **affinity**
 | **Metal** | the badgermoles' style (see [Progression](progression.md#the-four-teachers)); or grow the metal affinity by bending earth deep underground near ore |
 | **Plants** | grow the plants affinity by bending water among leaves and roots, with little open water |
 | **Blood** | read Hama's scroll; or grow the blood affinity (water by night, little water near, living creatures near). The grown route also needs water mastery of 0.8 (Expert or better) |
-| **Healing** | opens once your water has healed anything |
+| **Healing** | grow the healing affinity by bending water while you are hurt, or with wounded players or animals near |
 | **Lightning** | grow the lightning affinity by firebending in thunderstorms under the open sky; or read the *Redirection* scroll |
 | **Combustion** | opens once you have practised it, or at fire mastery 0.75 |
 | **Spirit** | opens once you have practised it, or at air mastery 0.75 |
@@ -34,6 +34,7 @@ Affinities are hidden. Every bend that gives you practice also looks at where yo
 | plants | water | among leaves and roots, little open water | plants stance |
 | blood | water | by night, little water near, creatures near | blood stance (waits for water mastery 0.8) |
 | ice | water | in snow and ice | an ice art |
+| healing | water | while you are hurt, or with the wounded near (monsters don't count) | healing stance |
 | metal | earth | deep underground near ore | metal stance |
 | lava | earth | in heat, by lava | lava stance |
 | sand | earth | in deserts and on sand | a sand art |

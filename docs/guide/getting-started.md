@@ -5,7 +5,7 @@ You need Minecraft **1.21.1** with **NeoForge 21.1.228 or newer**, and Java 21. 
 
 | Mod | Version | Where |
 |---|---|---|
-| The Four Benders | 0.1.0 | client and server |
+| The Four Benders | 0.9.0 | client and server |
 | [Sable](https://modrinth.com/mod/sable) | 2.0.6 or newer | client and server |
 | [GeckoLib](https://modrinth.com/mod/geckolib) | 4.8 or newer | client and server |
 | [playerAnimator](https://modrinth.com/mod/playeranimator) | 2.0.4 or newer | client (a server can skip it) |
@@ -51,4 +51,4 @@ New bending is weak. Until a move has grown a little, its key only does a first,
 **Operators** can skip all of this with `/avatar element <earth|water|fire|air> [players]`, or `/avatar basic learn <player> all`.
 
 ## Not a bender?
-If your bending is taken (energybending) or an operator sets you to `none`, you fight as a chi-blocker: three quick jabs at someone block their chi. See [Controls > Without bending](controls.md#without-bending).
+If your bending is taken (energybending) or an operator sets you to `none`, you fight as a chi-blocker: three quick jabs at someone block their chi. See [Controls > Without bending](controls.md#without-bending). Taken bending can come back: the Avatar can return it, and so can a [lion turtle](world.md#the-lion-turtle).

@@ -14,18 +14,17 @@ Keys are the defaults; rebind them in Options > Controls > Avatar, and the in-ga
 |---|---|
 | **Left click** | push; at a wall or the ground right before you: blast off it, you are thrown back. Held, it is a stream of wind (below); a gust is air gathered with **V** and sent |
 | **Left click** (hold) | a stream of wind blows from your hands where you look for as long as you hold, carrying along what it meets (**Shift**: broad). In the air, looking down, it is still the jet of puffs that holds you up |
-| **V** (tap) | pull what you look at to you (at a wall or the ground, nobody near your crosshair: it pulls you there). Held, nothing goes by itself: you take hold of the air (below) |
+| **V** (tap) | pull what you look at to you. Held, nothing goes by itself: you take hold of the air (below) |
 | **V** (hold), then move your look, or walk | air gathers in your hands: the farther your hand travels, the more. **Left click** sends it: a harder push, then a gust that follows your look. Holding still gathers nothing (it draws a breath, below) |
-| **V** (hold), then a hard jerk of your look | a yank: whoever or whatever you look at flies to you; nothing there and a wall on your look: you fly to the wall |
+| **V** (hold), then a hard jerk of your look | a yank: whoever or whatever you look at flies to you |
 | **Shift** + **V** (hold) | draw the air in from all round you to your hands, and loose items and small creatures with it; **Left click** blows it out as breath of wind, let go and it goes quietly |
 | **V** (hold), then **Left click** | breath of wind: draw a breath in, then blow it out in a cone; it throws whoever it meets, puts out fire, candles and campfires, and frosts the water it blows over |
-| **V**, then **G** | air ball: the air in your hands packs into a spinning ball over your palm, drawing in the items near (the marble trick); **Left click** throws it and it goes where you look: it bounces off walls, bowls people over and picks up what it rolls over |
-| **V**, **G**, then **Z** | air scooter: hop on your air ball, as Aang does |
-| **Right click** (hold) | take hold of the air where you look. Sweep your look and a current of air runs the way you sweep, carrying along whatever it meets: your sweeps are your guard. Circle your look and the air winds down into a whirl there; keep circling and it stands up into a tornado that runs off where you look. Swing the air up round you from your legs: a spout. **Left click** while holding it: a beam of wind for two seconds. A tap does nothing |
-| **Right click** (at someone) | a bubble of air round them: it slows them and turns shots aside while you hold it; **V** then drags it to you (a master, or one who read Zaheer's scroll, draws its air out) |
+| **V** (hold), then circle your look | air ball: the air in your hands rolls into a spinning ball over your palm, drawing in the items near (the marble trick); **Left click** throws it and it goes where you look: it bounces off walls, bowls people over and picks up what it rolls over |
+| **Right click** (hold) | take hold of the air where you look. Sweep your look and a current of air runs the way you sweep, carrying along whatever it meets: your sweeps are your guard. Circle your look and the air winds down into a whirl there; keep circling and it stands up into a tornado that runs off where you look. **Left click** while holding it: a beam of wind for two seconds. A tap does nothing |
+| **Right click** (at someone) | a bubble of air round them: it slows them and turns shots aside while you hold it; circle your look on them and a pocket of packed air wraps round them and stalls them (**G** at it: it bursts and throws them); **V** then drags it to you (a master, or one who read Zaheer's scroll, draws its air out) |
+| **V** (hold), at your bubble right after making it | the vacuum, once you know it (a master of air, or one who read Zaheer's scroll): the air is drawn out of the bubble and their breath with it; they cannot breathe while you hold. Let go and the air claps back in; a blow to you breaks it |
 | **Right click** (hold, at a wall right before you) | a skin of wind along the wall while you hold it |
-| **G** | pack the air where you look into a dense pocket (**G** again: it bursts outward) and compress your air into slices, or loosen it again |
-| **G** (at someone) | a cushion of packed air stalls them (**G** again: it bursts and throws them) |
+| **G** | compress your air into slices, or loosen it again |
 
 ### Raise and ride
 
@@ -38,8 +37,8 @@ Keys are the defaults; rebind them in Options > Controls > Avatar, and the in-ga
 | **R**, then **Z** | ride your updraft up |
 | **R** (at a whirl you just made), then **Left click** | a whirl stands into a tornado, then runs down your look and throws out what it carried |
 | run a lap, then **R** | a tornado round you, Aang's against Bumi (or run the lap with **R** held): each lap more makes it taller; shots and rocks thrown into it are carried round and thrown back at whoever threw them, creatures caught in it are spun up and flung out |
-| **R** (at your feet) | air scooter (**R** or **Right click** again: off) |
-| **R** (in the air) | air spout (**R** again lands). On it, **Right click** works as on the ground: sweep for the current |
+| **Z** (hold, looking at your feet), then circle your look | air scooter: a ball of air spins up under you and you ride it, as Aang does (**Z** again: off). Let go of **Z** without circling and it is the leap |
+| **R** (hold, looking down at your feet), then raise your look | air spout: it lifts you as high as you raise your look (level is its full height); let go of **R** to land. On it, **Right click** works as on the ground: sweep for the current |
 | **R** (in the air, with the flight trait) | flight, a trait given by command (/avatar trait): you fly freely, as Zaheer; **R** again lands |
 
 ### What you just made
@@ -64,6 +63,7 @@ Keys are the defaults; rebind them in Options > Controls > Avatar, and the in-ga
 | Keys | What it does |
 |---|---|
 | Gusts and breath | open wooden doors, gates and trapdoors, ring bells, sound note blocks, put out fire, candles and campfires, blow snow away |
+| Ships and loose physics blocks | your wind pushes them, and their sails catch more of it (wool, carpets, banners; a ship's sails most when they face your wind, nothing edge-on): light craft sail off, heavy ones barely stir; struck off the middle, they turn |
 
 ### Stances
 

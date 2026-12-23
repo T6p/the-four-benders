@@ -9,6 +9,7 @@ An unofficial fan mod for **Minecraft 1.21.1 on NeoForge**.
 
 This repository holds the **[player guide](docs/guide/README.md)** and the place to
 **[report bugs](https://github.com/T6p/the-four-benders/issues)**. The mod's source code is not public.
+It describes version **0.9.0**. What changed in each version is in the [changelog](CHANGELOG.md).
 
 ## Download
 
@@ -37,6 +38,19 @@ This repository holds the **[player guide](docs/guide/README.md)** and the place
 - **A world that bends back.** Bender NPCs with their own village fighting customs, masters who teach and
   spar, practice drills, sky bison, badgermoles and dragons to learn from, temples, forts, ruins and
   shrines, the sun, moon, comet and eclipses changing how strong each element is.
+- **[The Spirit World](docs/guide/spirit-world.md)**, lit by what you feel: calm, it is bright; angry or afraid, it goes dark.
+  The Tree of Time, Koh the Face Stealer, Hei Bai, Iroh's tea, the Fog of Lost Souls, and spirit portals the
+  Avatar can open for everyone.
+- **[Wan Shi Tong's Library](docs/guide/spirit-world.md#wan-shi-tongs-library)**, buried under a lone tower in the desert, and its owl.
+- **[Lion turtles](docs/guide/world.md#the-lion-turtle)**: islands far out at sea that are not islands. One can teach the Avatar energybending.
+- **[Enemies of the show](docs/guide/world.md#enemies-of-the-show)**: the Dai Li, the Equalists and a combustion assassin, out in the world
+  and in hideouts under the ground.
+- **Matches and duels:** raise a [pro-bending arena](docs/guide/arena.md) with its bell and play NPC teams or friends, or
+  settle it in an [Agni Kai](docs/guide/agni-kai.md).
+- **[Weapons](docs/guide/weapons.md) for anyone**, bender or not: boomerang, war fans, throwing knives, bola, smoke bombs,
+  shock gloves and a grappling hook, with extra tricks for those who bend nothing.
+- **The Avatar.** One player in a world can learn all four elements from their masters and wake the
+  [Avatar State](docs/guide/progression.md#the-avatar-cycle).
 - **You grow by using it.** You are born with an element and learn its basics one key at a time in
   short training drills (N). Your bending gets stronger the more varied your practice is. Repeating one move over and over stops teaching you.
 - **J** opens a scroll listing every move with your own key bindings. **K** turns bending off.
@@ -68,7 +82,7 @@ Bending is decided on the server, so it works the same for everyone.
 ## Player guide
 
 [docs/guide](docs/guide/README.md): getting started, controls, every move for each element, stances,
-progression, the world, [commands and config](docs/guide/commands-and-config.md), servers and an FAQ.
+progression, the world, the Spirit World, weapons, the arena, the Agni Kai, [commands and config](docs/guide/commands-and-config.md), servers and an FAQ.
 
 ## Reporting a bug
 
