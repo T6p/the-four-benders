@@ -23,6 +23,7 @@ Highlights: the Harmonic Convergence, hail, and a settings page.
   - It has its own battle music: a part for each stage of the fight, and one for his end.
   - Only the Avatar can strike the last blow. If they are elsewhere when he is worn down, he gathers himself again: hold him until they are back.
   - Nobody has to fight him. Left alone, he sinks back into the tree when the planets part.
+  - The planets, both spirits' light and dark, and all the rest of it show under Iris shader packs too.
 - **What it leaves behind.** Win, and the portals stay open, with lights in the night sky and friendly spirits after dark. If the Avatar dies fighting him and nobody beats him in time, the days are dimmer for a while, dark spirits walk by night, and rifts hang open in the land. That passes by itself after five days, or as soon as you have crouched still beside each rift and sewn it shut with light.
 - **The Orrery of the Seven**, for everyone who was there when he fell: seven little planets over a stone foot, which draw into line as a convergence nears. Right-click it for the days left.
 - **Hail.** Blow wind through bent ice, a friend's or your own, and it tears loose and flies on with the wind as hailstones that sting and chill. Any wind does it to ice that is held, thrown or lying about; an ice wall takes a gathered gust. Shields stop hailstones, and another airbender can blow them back.
@@ -38,10 +39,12 @@ Highlights: the Harmonic Convergence, hail, and a settings page.
 
 ### Fixed
 - A quick punch with the water arms often did nothing, most of all to someone close. The fist lands now.
+- Iron bands aimed at someone's legs hit the ground in front of them. They fly to what you aim at now.
 - Firebending did nothing at all to spirits: not to dark ones, not to Hei Bai in his rage. It burns them now.
 - A gathered gust aimed at a wall climbed and hit more than a block above where you aimed. It goes where you look now.
 - **Land claims and spawn protection** held for earth and lava, but some moves slipped past them: fire melted ice and lit or put out candles and campfires, wind blew out lights and pushed wooden doors, trapdoors and gates open, water froze or cooled lava, rocks thrown in from outside stayed there as blocks, combustion could blow holes in it, and metal plates, vine pillars and hardened vines stood up in its air. Every move asks now, for every block it would change.
 - Firebender's heat on ice made by bending left real water behind. The ice gives back what was there before.
+- Under a shader pack, the light of the spirit portals was three flat strips. It glows as it should now.
 
 ## 0.9.0
 
